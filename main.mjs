@@ -1,3 +1,5 @@
+// Fastest nested JSON flattener to dotted CSV: one parse, one flattening
+// pass with per-prefix caches, sparse-row assembly, one output write.
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 
 const inDir = process.env.MAKEFUN_INPUT_DIR || '/input';
